@@ -1,0 +1,10 @@
+**/*.md
+**/*.MD
+**/*.txt
+**/*.log
+**/*.map
+**/*.test.*
+**/__tests__/**
+**/.github/**
+**/.vscode/**
+**/.idea/**
